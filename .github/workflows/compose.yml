@@ -39,7 +39,7 @@ jobs:
       - name: Egyptian voice
         run: |
           mkdir -p /tmp/tts && cd /tmp/tts
-          curl -sSL -o tts.tar.xz "https://github.com/hetopedia/kinora-engine2/releases/download/assets/kinora-egyptian-tts.tar.xz"
+          curl -sSL -o tts.tar.xz "https://github.com/hetopedia/kinora-engine2/releases/download/assets/kinora-egyptian-tts-v2.tar.xz"
           tar xf tts.tar.xz
           ls
 
