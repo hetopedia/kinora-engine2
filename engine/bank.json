@@ -267,6 +267,55 @@
         "bank_night_4.jpg",
         "bank_night_5.jpg"
       ]
+    },
+    "egypt2050": {
+      "ar": [
+        "٢٠٥٠",
+        "2050",
+        "مستقبل",
+        "المستقبل",
+        "مصر المستقبل",
+        "القاهرة المستقبل",
+        "نيلي مستقبلي"
+      ],
+      "en": [
+        "2050",
+        "future egypt",
+        "futuristic egypt",
+        "future cairo",
+        "futuristic cairo",
+        "egypt 2050",
+        "future nile",
+        "futuristic",
+        "future city",
+        "sci-fi egypt"
+      ],
+      "shots": [
+        "bank_egypt2050_00.jpg",
+        "bank_egypt2050_01.jpg",
+        "bank_egypt2050_02.jpg",
+        "bank_egypt2050_03.jpg",
+        "bank_egypt2050_04.jpg",
+        "bank_egypt2050_05.jpg",
+        "bank_egypt2050_06.jpg",
+        "bank_egypt2050_07.jpg",
+        "bank_egypt2050_08.jpg",
+        "bank_egypt2050_09.jpg",
+        "bank_egypt2050_10.jpg",
+        "bank_egypt2050_11.jpg",
+        "bank_egypt2050_12.jpg",
+        "bank_egypt2050_13.jpg",
+        "bank_egypt2050_14.jpg",
+        "bank_egypt2050_15.jpg",
+        "bank_egypt2050_16.jpg",
+        "bank_egypt2050_17.jpg",
+        "bank_egypt2050_18.jpg",
+        "bank_egypt2050_19.jpg",
+        "bank_egypt2050_20.jpg",
+        "bank_egypt2050_21.jpg",
+        "bank_egypt2050_22.jpg",
+        "bank_egypt2050_23.jpg"
+      ]
     }
   },
   "default_theme": "cairo",
