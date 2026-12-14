@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Python deps
         run: |
           python -m pip install --upgrade pip
