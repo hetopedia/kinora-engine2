@@ -94,7 +94,7 @@ def shots_for(theme, n):
 # ------------------------------------------------------- prompt stills (Workers AI)
 IMAGE_API = os.environ.get("KINORA_IMAGE_API", "").rstrip("/")
 IMAGE_KEY = os.environ.get("KINORA_IMAGE_KEY", "")
-STILLS_MAX = int(os.environ.get("KINORA_STILLS_MAX", "6") or 6)
+STILLS_MAX = int(os.environ.get("KINORA_STILLS_MAX", "4") or 6)
 
 # لقطات مقترحة لكل مشهد، عشان كل صورة تخدم السطر اللي بتتقال
 SCENE_CUES = [
