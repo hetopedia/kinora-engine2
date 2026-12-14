@@ -1,0 +1,55 @@
+name: kinora-compose
+
+# Kinora's own video composer. No third-party video model: stills from our shot
+# bank, Egyptian Arabic narration from the packaged offline voice, music
+# synthesised in-process, edit by ffmpeg. Standard runners in a public repo are
+# free, so the only real limits are concurrency and the 6h per-job cap.
+
+on:
+  repository_dispatch:
+    types: [compose]
+  workflow_dispatch:
+  schedule:
+    - cron: '*/10 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kinora-compose
+  cancel-in-progress: false
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install soundfile numpy pillow
+
+      - name: Egyptian voice
+        run: |
+          mkdir -p /tmp/tts && cd /tmp/tts
+          curl -sSL -o tts.tar.xz "https://github.com/hetohq/hetostudio/releases/download/assets/kinora-egyptian-tts.tar.xz"
+          tar xf tts.tar.xz
+          ls
+
+      - name: Compose
+        env:
+          RELAY_KEY: ${{ secrets.RELAY_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          API: https://hetostudio.pages.dev
+          KINORA_TTS_DIR: /tmp/tts/kinora-egyptian-tts
+          BUDGET_SECONDS: '1500'
+          JOB_LIMIT: '3'
+        run: bash scripts/compose_worker.sh

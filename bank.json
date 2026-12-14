@@ -1,0 +1,279 @@
+{
+  "style": "cinematic film still, anamorphic lens, dramatic natural light, rich color grading, shallow depth of field, photoreal, no text, no watermark",
+  "themes": {
+    "cairo": {
+      "ar": [
+        "القاهرة",
+        "المعادي",
+        "الزمالك",
+        "مصر",
+        "النيل",
+        "فلوكة",
+        "كوبري",
+        "شارع مصري",
+        "المدن المصرية"
+      ],
+      "en": [
+        "cairo",
+        "nile",
+        "egypt city",
+        "felucca",
+        "cairo street",
+        "egyptian capital"
+      ],
+      "shots": [
+        "bank_cairo_0.jpg",
+        "bank_cairo_1.jpg",
+        "bank_cairo_2.jpg",
+        "bank_cairo_3.jpg",
+        "bank_cairo_5.jpg"
+      ]
+    },
+    "historic": {
+      "ar": [
+        "الأهرامات",
+        "هرم",
+        "الجيزة",
+        "فرعون",
+        "معبد",
+        "متحف",
+        "الفسطاط",
+        "مسجد",
+        "تاريخ",
+        "مصر القديمة",
+        "آثار",
+        "قاهرة قديمة",
+        "الحسين"
+      ],
+      "en": [
+        "pyramid",
+        "giza",
+        "pharaoh",
+        "temple",
+        "museum",
+        "historic",
+        "old cairo",
+        "mosque",
+        "ancient",
+        "sphinx"
+      ],
+      "shots": [
+        "bank_historic_0.jpg",
+        "bank_historic_1.jpg",
+        "bank_historic_2.jpg",
+        "bank_historic_3.jpg",
+        "bank_historic_4.jpg",
+        "bank_historic_5.jpg"
+      ]
+    },
+    "desert": {
+      "ar": [
+        "صحراء",
+        "رمل",
+        "كثبان",
+        "واحة",
+        "سينا",
+        "بدو",
+        "جمل",
+        "رحلة صحراوية"
+      ],
+      "en": [
+        "desert",
+        "sand",
+        "dune",
+        "oasis",
+        "sahara",
+        "sinai",
+        "camel",
+        "bedouin"
+      ],
+      "shots": [
+        "bank_desert_0.jpg",
+        "bank_desert_1.jpg",
+        "bank_desert_2.jpg",
+        "bank_desert_3.jpg",
+        "bank_desert_4.jpg",
+        "bank_desert_5.jpg"
+      ]
+    },
+    "sea": {
+      "ar": [
+        "بحر",
+        "ساحل",
+        "الإسكندرية",
+        "موج",
+        "مركب",
+        "سمك",
+        "ميناء",
+        "شاطئ",
+        "غواصة",
+        "مياه"
+      ],
+      "en": [
+        "sea",
+        "ocean",
+        "coast",
+        "beach",
+        "alexandria",
+        "wave",
+        "boat",
+        "harbour",
+        "harbor",
+        "underwater",
+        "mediterranean"
+      ],
+      "shots": [
+        "bank_sea_0.jpg",
+        "bank_sea_1.jpg",
+        "bank_sea_2.jpg",
+        "bank_sea_3.jpg",
+        "bank_sea_4.jpg",
+        "bank_sea_5.jpg"
+      ]
+    },
+    "city": {
+      "ar": [
+        "مدينة حديثة",
+        "أبراج",
+        "مترو",
+        "قطار",
+        "جسر",
+        "كوبري معلق",
+        "مستقبل",
+        "العاصمة الإدارية",
+        "مبانٍ",
+        "عمارة"
+      ],
+      "en": [
+        "modern city",
+        "skyscraper",
+        "tower",
+        "metro",
+        "train",
+        "bridge",
+        "future",
+        "downtown",
+        "architecture",
+        "urban"
+      ],
+      "shots": [
+        "bank_city_0.jpg",
+        "bank_city_1.jpg",
+        "bank_city_2.jpg",
+        "bank_city_4.jpg",
+        "bank_city_5.jpg"
+      ]
+    },
+    "nature": {
+      "ar": [
+        "طبيعة",
+        "زرع",
+        "حقل",
+        "جبل",
+        "جبال",
+        "شجر",
+        "غابة",
+        "نبات",
+        "مطر",
+        "نهر",
+        "ريف",
+        "خضرة"
+      ],
+      "en": [
+        "nature",
+        "field",
+        "mountain",
+        "forest",
+        "tree",
+        "rain",
+        "river",
+        "countryside",
+        "green",
+        "farm"
+      ],
+      "shots": [
+        "bank_nature_0.jpg",
+        "bank_nature_1.jpg",
+        "bank_nature_2.jpg",
+        "bank_nature_3.jpg",
+        "bank_nature_4.jpg",
+        "bank_nature_5.jpg"
+      ]
+    },
+    "people": {
+      "ar": [
+        "ناس",
+        "شخص",
+        "طفل",
+        "رجل",
+        "امرأة",
+        "مزارع",
+        "عامل",
+        "سوق",
+        "وجوه",
+        "بشر",
+        "مهندس"
+      ],
+      "en": [
+        "people",
+        "portrait",
+        "child",
+        "man",
+        "woman",
+        "farmer",
+        "worker",
+        "market",
+        "faces",
+        "human",
+        "engineer"
+      ],
+      "shots": [
+        "bank_people_0.jpg",
+        "bank_people_1.jpg",
+        "bank_people_2.jpg",
+        "bank_people_4.jpg",
+        "bank_people_5.jpg"
+      ]
+    },
+    "night": {
+      "ar": [
+        "ليل",
+        "نجوم",
+        "قمر",
+        "سماء",
+        "غروب",
+        "شروق",
+        "برق",
+        "سحاب",
+        "مجرى التبانة"
+      ],
+      "en": [
+        "night",
+        "star",
+        "moon",
+        "sky",
+        "sunset",
+        "sunrise",
+        "storm",
+        "cloud",
+        "milky way",
+        "galaxy"
+      ],
+      "shots": [
+        "bank_night_0.jpg",
+        "bank_night_1.jpg",
+        "bank_night_2.jpg",
+        "bank_night_3.jpg",
+        "bank_night_4.jpg",
+        "bank_night_5.jpg"
+      ]
+    }
+  },
+  "default_theme": "cairo",
+  "mix": [
+    "cairo",
+    "city",
+    "historic",
+    "night"
+  ]
+}
